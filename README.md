@@ -1,0 +1,3 @@
+This repository contains learning prototypes created to document the technologies and concepts I explored during my internship at Info Brain Technologies Pvt. Ltd.
+
+The code in this repository is not the official company source code. It contains simplified practice examples and prototypes used to understand DataTables, form validation, Dapper ORM, PostgreSQL interaction, and ASP.NET Core MVC-related development concepts.
